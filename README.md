@@ -90,5 +90,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 🤝 Contact
 
 * **Publisher:** [Sednium](https://sednium.com)
-* **Support:** [support@sednium.com](mailto:support@sednium.com)
+* **Support:** [bhoid@sednium.com](mailto:bhoid@sednium.com)
 * **GitHub Organization:** [CoderBhoid](https://github.com/CoderBhoid)
