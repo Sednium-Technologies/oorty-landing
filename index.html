@@ -2,62 +2,45 @@
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
     <!-- Primary SEO Meta Tags -->
-    <title>Sednium Oorty — Multi-Model AI Chat & Coding Orchestration Platform</title>
-    <meta name="description" content="Sednium Oorty is a powerful multi-model AI orchestration platform. Chat with Google Gemini, OpenAI, Anthropic, xAI, Groq, and more through a single interface. Run local AI with Ollama and HuggingFace. Orchestrate agents with Rosette.">
-    <meta name="keywords" content="AI chat, multi-model AI, AI orchestration, Oorty, Sednium Oorty, AI coding, chatbot, LLM, OpenAI, Google Gemini, Anthropic, Ollama, HuggingFace, local AI, multi-agent, Rosette AI, AI platform, free AI chat, coding assistant, AI coding assistant, multi-provider AI, AI orchestration platform, Sednium Rosette, AI chat interface, AI developer tools">
-    <meta name="author" content="Sednium">
+    <title>Sednium Oorty — One Interface for Every AI Model</title>
+    <meta name="description" content="Sednium Oorty is a local-first, multi-model AI chat and coding orchestration platform. Connect 8+ cloud providers, run on-device local models via Ollama and Hugging Face, and orchestrate agents with Rosette.">
+    <meta name="keywords" content="Sednium Oorty, Oorty, multi-model AI, AI orchestration, local AI, Ollama, Hugging Face, Rosette Gateway, OpenAI, Google Gemini, Anthropic, xAI, Groq, coding assistant">
+    <meta name="author" content="Sednium Technologies">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://oorty.sednium.com/">
-    <meta name="googlebot" content="index, follow">
-    <meta name="language" content="English">
-    <meta name="geo.region" content="US">
-    <meta name="geo.placename" content="Sednium">
-    <link rel="alternate" hreflang="en" href="https://oorty.sednium.com/">
-    <link rel="alternate" hreflang="x-default" href="https://oorty.sednium.com/">
+    <meta name="theme-color" content="#FDFBF7">
+    <meta name="color-scheme" content="light">
 
-    <!-- Open Graph / Facebook -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://oorty.sednium.com/">
-    <meta property="og:title" content="Sednium Oorty — One Interface, Every AI Model">
-    <meta property="og:description" content="Multi-model AI chat and coding orchestration platform. Switch between 8+ AI providers, run local models, and orchestrate agents — all from one beautiful interface.">
+    <meta property="og:title" content="Sednium Oorty — One Interface for Every AI Model">
+    <meta property="og:description" content="Local-first multi-model AI workspace. Switch between 8+ cloud providers, run offline models, and orchestrate multi-agent workflows with Rosette.">
     <meta property="og:image" content="https://oorty.sednium.com/assets/logo.jpg">
-    <meta property="og:image:width" content="768">
-    <meta property="og:image:height" content="768">
-    <meta property="og:image:alt" content="Sednium Oorty — Multi-Model AI Chat Platform">
     <meta property="og:site_name" content="Sednium Oorty">
     <meta property="og:locale" content="en_US">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://oorty.sednium.com/">
-    <meta name="twitter:title" content="Sednium Oorty — One Interface, Every AI Model">
-    <meta name="twitter:description" content="Multi-model AI chat and coding orchestration. 8+ providers, local AI, multi-agent orchestration with Rosette.">
+    <meta name="twitter:title" content="Sednium Oorty — One Interface for Every AI Model">
+    <meta name="twitter:description" content="Local-first multi-model AI chat and coding orchestration. 8+ providers, local AI, and Rosette multi-agent routing.">
     <meta name="twitter:image" content="https://oorty.sednium.com/assets/logo.jpg">
-    <meta name="twitter:image:alt" content="Sednium Oorty — Multi-Model AI Chat Platform">
 
-    <!-- Favicon & App Icon -->
-    <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
-    <link rel="apple-touch-icon" href="assets/logo.jpg">
-    <meta name="theme-color" content="#EC5E27">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <meta name="apple-mobile-web-app-title" content="Oorty">
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="/assets/logo.jpg">
+    <link rel="apple-touch-icon" href="/assets/logo.jpg">
 
-    <!-- Preconnect & DNS Prefetch for performance -->
+    <!-- Typography: Playfair Display (Editorial Display) + Urbanist (Clean UI Sans) + Space Mono (ASCII & Code) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
-    <link rel="dns-prefetch" href="https://www.google-analytics.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Space+Mono:wght@400;700&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
 
-    <!-- Google Fonts: display=swap for performance -->
-    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
-
-    <!-- JSON-LD Structured Data: SoftwareApplication -->
+    <!-- Structured Data -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -66,796 +49,809 @@
         "alternateName": "Oorty",
         "url": "https://oorty.sednium.com",
         "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Web",
-        "description": "Sednium Oorty is a multi-model AI chat and coding orchestration platform that lets you connect to 8+ AI providers, run local AI models, and orchestrate multi-agent workflows with Rosette.",
+        "operatingSystem": "Web, Linux, macOS, Windows, Android",
+        "description": "Local-first multi-model AI chat and coding orchestration platform supporting 8+ cloud providers, Ollama, Hugging Face, and Rosette multi-agent orchestration.",
         "image": "https://oorty.sednium.com/assets/logo.jpg",
         "offers": {
             "@type": "Offer",
             "price": "0",
-            "priceCurrency": "USD",
-            "description": "Free to start — bring your own API keys",
-            "availability": "https://schema.org/InStock"
+            "priceCurrency": "USD"
         },
         "author": {
             "@type": "Organization",
-            "name": "Sednium",
-            "url": "https://sednium.com"
-        },
-        "featureList": [
-            "Multi-Model Orchestration via Sednium Rosette API",
-            "8+ AI Provider Support (Google Gemini, OpenAI, Anthropic, xAI, Groq, OpenRouter, NVIDIA NIM, Ollama)",
-            "Specialized Chat Modes (Quick, Thinking, Coding)",
-            "Local AI Models (Ollama, LM Studio)",
-            "Hugging Face Model Integration",
-            "Multi-Agent Orchestration with Rosette",
-            "Custom System Instructions",
-            "Configuration Presets",
-            "Attachments & Context",
-            "Chat History Management"
-        ],
-        "screenshot": "https://oorty.sednium.com/assets/logo.jpg",
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "5",
-            "reviewCount": "3",
-            "bestRating": "5",
-            "worstRating": "1"
-        }
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data: Organization -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Sednium",
-        "url": "https://sednium.com",
-        "logo": "https://oorty.sednium.com/assets/logo.jpg",
-        "sameAs": [
-            "https://github.com/CoderBhoid"
-        ],
-        "contactPoint": {
-            "@type": "ContactPoint",
-            "email": "support@sednium.com",
-            "contactType": "customer support"
-        }
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data: WebSite with SearchAction -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Sednium Oorty",
-        "alternateName": "Oorty",
-        "url": "https://oorty.sednium.com",
-        "publisher": {
-            "@type": "Organization",
-            "name": "Sednium",
+            "name": "Sednium Technologies",
             "url": "https://sednium.com"
         }
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data: FAQPage -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "What is Sednium Oorty and how does it work?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sednium Oorty is a multi-model AI chat and coding orchestration platform. It allows you to connect to multiple AI providers (OpenAI, Google, Anthropic, etc.) and use their models through a single, unified interface. You bring your own API keys and can switch between models and specialized chat modes instantly."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Do I need to pay for API usage separately?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, Oorty is a client that connects to AI providers using your own API keys. You are responsible for the API usage costs from each provider. However, this means you only pay for what you use and get direct access to the latest models without any markup."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is my data safe with Sednium Oorty?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Absolutely. Your API keys are stored locally on your device and are never sent to our servers. Your conversations are processed directly through the AI providers you connect to. We prioritize your privacy and data security at every level."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What is the Sednium Rosette API?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sednium Rosette is our proprietary API that powers the multi-model orchestration feature in Oorty. It enables intelligent routing and combination of multiple AI models to deliver the best possible responses for chat and coding tasks."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I use Sednium Oorty for commercial projects?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes! Oorty is designed for both personal and commercial use. Whether you are a solo developer, a small team, or an enterprise, Oorty scales to meet your AI orchestration needs."
-                }
-            }
-        ]
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data: WebPage with BreadcrumbList -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Sednium Oorty — Multi-Model AI Chat & Coding Orchestration Platform",
-        "description": "Sednium Oorty is a powerful multi-model AI orchestration platform. Chat with multiple AI providers through a single interface. Run local AI, orchestrate agents with Rosette.",
-        "url": "https://oorty.sednium.com/",
-        "isPartOf": {
-            "@type": "WebSite",
-            "name": "Sednium",
-            "url": "https://sednium.com"
-        },
-        "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Sednium",
-                    "item": "https://sednium.com"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Oorty",
-                    "item": "https://oorty.sednium.com"
-                }
-            ]
-        }
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data: SiteNavigationElement -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "SiteNavigationElement",
-        "name": "Main Navigation",
-        "url": "https://oorty.sednium.com/",
-        "hasPart": [
-            { "@type": "SiteNavigationElement", "name": "Features", "url": "https://oorty.sednium.com/#features" },
-            { "@type": "SiteNavigationElement", "name": "How It Works", "url": "https://oorty.sednium.com/#how-it-works" },
-            { "@type": "SiteNavigationElement", "name": "Local AI", "url": "https://oorty.sednium.com/#local-ai" },
-            { "@type": "Testimonials", "url": "https://oorty.sednium.com/#testimonials" },
-            { "@type": "SiteNavigationElement", "name": "FAQ", "url": "https://oorty.sednium.com/#faq" },
-            { "@type": "SiteNavigationElement", "name": "Contact", "url": "https://oorty.sednium.com/#contact" }
-        ]
     }
     </script>
 </head>
 <body>
-    <a href="#hero" class="skip-link">Skip to main content</a>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- ========== Navigation ========== -->
-    <nav id="navbar" role="navigation" aria-label="Main navigation">
-        <div class="nav-container">
-            <a href="#" class="logo" aria-label="Sednium Oorty — Home">
-                <img src="assets/logo.jpg" alt="Sednium Oorty app icon" class="logo-img" width="36" height="36">
-                <span class="logo-text">Oorty</span>
+    <!-- ========== Top Navigation Bar (Strict 3-Zone Contract) ========== -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <!-- Zone 1: Brand Wordmark -->
+            <a href="#top" class="brand" aria-label="Sednium Oorty home">
+                <img src="/assets/logo.jpg" alt="" class="brand-icon" width="28" height="28" decoding="async" referrerpolicy="no-referrer">
+                <span class="brand-name">Oorty</span>
             </a>
-            <div class="nav-links" id="navLinks">
-                <a href="#features" class="nav-link">Features</a>
-                <a href="#how-it-works" class="nav-link">How It Works</a>
+
+            <!-- Zone 2: 5 Single-Line Navigation Links -->
+            <nav class="primary-nav" aria-label="Primary navigation">
+                <a href="#modes" class="nav-link">Modes</a>
+                <a href="#capabilities" class="nav-link">Capabilities</a>
                 <a href="#local-ai" class="nav-link">Local AI</a>
-                <a href="#testimonials" class="nav-link">Testimonials</a>
                 <a href="#faq" class="nav-link">FAQ</a>
                 <a href="#contact" class="nav-link">Contact</a>
-            </div>
-            <div class="nav-actions">
-                <a href="https://github.com/CoderBhoid" class="github-link" target="_blank" rel="noopener" aria-label="Sednium Oorty on GitHub">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
-                </a>
-                <a href="mailto:support@sednium.com" class="btn btn-outline nav-support-btn">Support</a>
-                <a href="https://oorty.sednium.com" class="btn btn-primary" target="_blank" rel="noopener">Launch App</a>
-            </div>
-            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </nav>
+            </nav>
 
-    <main>
-    <!-- ========== Hero Section ========== -->
-    <section class="hero" id="hero" aria-label="Sednium Oorty — Multi-Model AI Platform">
-        <div class="hero-particles" id="particles" aria-hidden="true"></div>
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title fade-in">
-                    <span class="highlight">Sednium Oorty.</span><br>
-                    One Interface. Every AI Model.
-                </h1>
-                <p class="hero-subtitle fade-in">
-                    Sednium Oorty is a powerful multi-model AI orchestration platform that lets you chat with
-                    multiple AI providers through a single, beautiful interface. Switch between models
-                    on the fly, run local AI, and orchestrate agentic workflows with Rosette.
-                </p>
-                <div class="hero-actions fade-in">
-                    <a href="https://oorty.sednium.com" class="btn btn-large btn-primary" rel="noopener">Start Chatting Free</a>
-                    <a href="#how-it-works" class="btn btn-large btn-outline">See How It Works</a>
-                </div>
-                <div class="hero-stats fade-in">
-                    <div class="stat">
-                        <span class="stat-number">8+</span>
-                        <span class="stat-label">AI Providers</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">3+</span>
-                        <span class="stat-label">Chat Modes</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">100%</span>
-                        <span class="stat-label">Free to Start</span>
-                    </div>
+            <!-- Zone 3: 1 Primary CTA + Mobile Toggle -->
+            <div class="header-cta">
+                <a href="https://oorty.sednium.com" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Launch App</a>
+                <button
+                    type="button"
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mobileNav"
+                >
+                    <span class="menu-bar" aria-hidden="true"></span>
+                    <span class="menu-bar" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+            <div class="container mobile-nav-inner">
+                <a href="#modes" class="mobile-nav-link">Modes</a>
+                <a href="#capabilities" class="mobile-nav-link">Capabilities</a>
+                <a href="#local-ai" class="mobile-nav-link">Local AI</a>
+                <a href="#workflow" class="mobile-nav-link">How It Works</a>
+                <a href="#faq" class="mobile-nav-link">FAQ</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+                <div class="mobile-nav-actions">
+                    <a href="https://oorty.sednium.com" class="btn btn-primary btn-full" target="_blank" rel="noopener noreferrer">Launch Oorty App</a>
+                    <a href="https://github.com/Sednium-Technologies/OORTY" class="btn btn-ghost btn-full" target="_blank" rel="noopener noreferrer">View on GitHub</a>
                 </div>
             </div>
-            <div class="hero-visual fade-in" aria-hidden="true">
-                <div class="chat-demo">
-                    <div class="chat-header">
-                        <div class="chat-dots">
-                            <span></span><span></span><span></span>
-                        </div>
-                        <span class="chat-title">Oorty Chat</span>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <!-- ========== Hero Section with Oorty Logo & Oort Cloud ASCII Animation ========== -->
+        <section class="hero" id="top" aria-labelledby="heroHeading">
+            <div class="container hero-inner">
+                <!-- Live ASCII Canvas derived from Oorty Logo + Oort Cloud Orbital Field -->
+                <div class="ascii-stage" data-testid="oorty-ascii-stage" aria-hidden="true">
+                    <canvas
+                        id="oortyAsciiCanvas"
+                        class="ascii-canvas"
+                        width="560"
+                        height="300"
+                        title="Interactive Oorty Oort Cloud ASCII emblem — move pointer or click to pulse"
+                    ></canvas>
+                </div>
+
+                <div class="hero-copy">
+                    <h1 id="heroHeading" class="hero-title">One interface for every AI model.</h1>
+                    <p class="hero-subtitle">
+                        Named after the Oort Cloud, Sednium Oorty brings cloud models, local GGUF and Ollama runtimes, and Rosette multi-agent orchestration into one private, zero-telemetry workspace.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="https://oorty.sednium.com" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+                            <span>Launch Oorty</span>
+                            <span aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a href="https://github.com/Sednium-Technologies/OORTY" class="btn btn-ghost btn-lg" target="_blank" rel="noopener noreferrer">
+                            <span>View on GitHub</span>
+                            <span aria-hidden="true">&#8599;</span>
+                        </a>
                     </div>
-                    <div class="chat-body">
-                        <div class="chat-message bot">
-                            <div class="chat-avatar">O</div>
-                            <div class="chat-bubble">
-                                Hello! I'm Oorty. How can I help you today?
-                            </div>
+
+                    <!-- Quiet Provider Roster (Zero Pills) -->
+                    <div class="provider-strip" aria-label="Supported AI providers">
+                        <span class="provider-strip-label">Works directly with your keys or local machine</span>
+                        <ul class="provider-list">
+                            <li>Google Gemini</li>
+                            <li>OpenAI</li>
+                            <li>Anthropic</li>
+                            <li>xAI</li>
+                            <li>Groq</li>
+                            <li>OpenRouter</li>
+                            <li>NVIDIA NIM</li>
+                            <li>Ollama</li>
+                            <li>Hugging Face</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Quiet Tabular Proof Strip -->
+                <dl class="hero-metrics" aria-label="Platform highlights">
+                    <div class="metric-item">
+                        <dt class="metric-label">Cloud &amp; local providers</dt>
+                        <dd class="metric-value">8+</dd>
+                    </div>
+                    <div class="metric-item">
+                        <dt class="metric-label">Specialized chat modes</dt>
+                        <dd class="metric-value">3</dd>
+                    </div>
+                    <div class="metric-item">
+                        <dt class="metric-label">Keys stored on our servers</dt>
+                        <dd class="metric-value">0</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- ========== 01. Modes & Provider Setup Explorer ========== -->
+        <section class="section section-border" id="modes" aria-labelledby="modesHeading">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-kicker">01. Modes &amp; Setup</p>
+                    <h2 id="modesHeading" class="section-title">Choose your mode, connect your provider</h2>
+                    <p class="section-desc">
+                        Switch modes mid-conversation without losing context. Pick how you want to work and see how Oorty connects to cloud keys or local hardware.
+                    </p>
+                </div>
+
+                <div class="setup-explorer" data-testid="setup-explorer">
+                    <div class="setup-toolbar">
+                        <div class="mode-tabs" role="tablist" aria-label="Oorty chat modes">
+                            <button
+                                type="button"
+                                role="tab"
+                                id="tab-quick"
+                                class="mode-tab"
+                                aria-selected="true"
+                                aria-controls="setupPanel"
+                                data-mode="quick"
+                            >
+                                Quick Mode
+                            </button>
+                            <button
+                                type="button"
+                                role="tab"
+                                id="tab-thinking"
+                                class="mode-tab"
+                                aria-selected="false"
+                                aria-controls="setupPanel"
+                                data-mode="thinking"
+                                tabindex="-1"
+                            >
+                                Thinking Mode
+                            </button>
+                            <button
+                                type="button"
+                                role="tab"
+                                id="tab-coding"
+                                class="mode-tab"
+                                aria-selected="false"
+                                aria-controls="setupPanel"
+                                data-mode="coding"
+                                tabindex="-1"
+                            >
+                                Coding Mode
+                            </button>
+                            <button
+                                type="button"
+                                role="tab"
+                                id="tab-rosette"
+                                class="mode-tab"
+                                aria-selected="false"
+                                aria-controls="setupPanel"
+                                data-mode="rosette"
+                                tabindex="-1"
+                            >
+                                Rosette Multi-Agent
+                            </button>
                         </div>
-                        <div class="chat-message user">
-                            <div class="chat-bubble">
-                                Build a React component for a dashboard
-                            </div>
+
+                        <div class="runtime-filter" role="group" aria-label="Filter compatible providers by runtime">
+                            <button type="button" class="runtime-btn" data-runtime="all" aria-pressed="true">All</button>
+                            <button type="button" class="runtime-btn" data-runtime="cloud" aria-pressed="false">Cloud BYOK</button>
+                            <button type="button" class="runtime-btn" data-runtime="local" aria-pressed="false">Local / Offline</button>
                         </div>
-                        <div class="chat-message bot">
-                            <div class="chat-avatar">O</div>
-                            <div class="chat-bubble code">
-                                <div class="code-header">
-                                    <span>Dashboard.jsx</span>
-                                    <span class="code-lang">React</span>
+                    </div>
+
+                    <div class="setup-panel" role="tabpanel" id="setupPanel" aria-labelledby="tab-quick">
+                        <!-- Left Column: Mode Overview -->
+                        <div class="setup-mode-col">
+                            <h3 class="setup-mode-title" id="modeTitle">Fast, concise answers without friction</h3>
+                            <p class="setup-mode-summary" id="modeSummary">
+                                Strips away verbose preamble for rapid everyday lookups, copy edits, summaries, and quick syntax checks.
+                            </p>
+
+                            <dl class="setup-spec-list">
+                                <div class="setup-spec-row">
+                                    <dt>Best for</dt>
+                                    <dd id="modeBestFor">Rapid Q&amp;A, drafting, summarizing docs, and low-latency daily lookups</dd>
                                 </div>
-                                <pre>import React from 'react';&#10;import { Card } from './Card';&#10;&#10;export default function Dashboard() {&#10;  return (&#10;    <div className="grid">&#10;      <Card title="Revenue" />&#10;    </div>&#10;  );&#10;}</pre>
+                                <div class="setup-spec-row">
+                                    <dt>Context &amp; files</dt>
+                                    <dd id="modeContext">Lightweight thread context with optional file and screenshot attachments</dd>
+                                </div>
+                                <div class="setup-spec-row">
+                                    <dt>Privacy path</dt>
+                                    <dd id="modePrivacy">Direct from your device to your chosen provider—or 100% offline locally</dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <!-- Right Column: Compatible Providers & Direct Setup Guide -->
+                        <div class="setup-provider-col">
+                            <div class="setup-provider-head">
+                                <h4 class="setup-subhead">Compatible providers</h4>
+                                <span class="setup-provider-count" id="providerCount">6 available</span>
+                            </div>
+
+                            <div class="provider-selector" id="providerSelector" role="radiogroup" aria-label="Select a provider to view setup details">
+                                <!-- Populated dynamically on boot and immediately rendered -->
+                                <button type="button" class="provider-choice" role="radio" aria-checked="true" data-provider="gemini">
+                                    <span class="provider-choice-name">Google Gemini</span>
+                                    <span class="provider-choice-meta">Cloud BYOK</span>
+                                </button>
+                                <button type="button" class="provider-choice" role="radio" aria-checked="false" data-provider="groq">
+                                    <span class="provider-choice-name">Groq</span>
+                                    <span class="provider-choice-meta">Cloud BYOK</span>
+                                </button>
+                                <button type="button" class="provider-choice" role="radio" aria-checked="false" data-provider="openai">
+                                    <span class="provider-choice-name">OpenAI</span>
+                                    <span class="provider-choice-meta">Cloud BYOK</span>
+                                </button>
+                                <button type="button" class="provider-choice" role="radio" aria-checked="false" data-provider="anthropic">
+                                    <span class="provider-choice-name">Anthropic</span>
+                                    <span class="provider-choice-meta">Cloud BYOK</span>
+                                </button>
+                                <button type="button" class="provider-choice" role="radio" aria-checked="false" data-provider="ollama">
+                                    <span class="provider-choice-name">Ollama &amp; LM Studio</span>
+                                    <span class="provider-choice-meta">Local / Offline</span>
+                                </button>
+                                <button type="button" class="provider-choice" role="radio" aria-checked="false" data-provider="openrouter">
+                                    <span class="provider-choice-name">OpenRouter</span>
+                                    <span class="provider-choice-meta">Cloud BYOK</span>
+                                </button>
+                            </div>
+
+                            <div class="connection-guide" id="connectionGuide" aria-live="polite">
+                                <div class="connection-meta">
+                                    <span id="providerConnectionType">Direct API Key</span>
+                                    <span aria-hidden="true">&middot;</span>
+                                    <span id="providerPrivacyBoundary">Device to Google AI directly</span>
+                                </div>
+                                <p class="connection-note" id="providerSetupNote">
+                                    Paste your Google AI Studio API key in Oorty Settings. Supports fast Flash models for Quick Mode and long-context Pro models for deep analysis.
+                                </p>
+                                <a href="https://oorty.sednium.com" class="inline-link setup-launch-link" target="_blank" rel="noopener noreferrer">
+                                    <span id="setupLaunchLabel">Open Google Gemini in Oorty</span>
+                                    <span aria-hidden="true">&rarr;</span>
+                                </a>
                             </div>
                         </div>
                     </div>
-                    <div class="chat-input">
-                        <span>Type a message...</span>
-                        <div class="chat-send">></div>
-                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ========== Providers Section ========== -->
-    <section class="providers" aria-label="Supported AI providers">
-        <div class="container">
-            <p class="providers-label">Works with leading AI providers</p>
-            <div class="providers-grid">
-                <div class="provider-item">Google Gemini</div>
-                <div class="provider-item">OpenAI</div>
-                <div class="provider-item">Anthropic</div>
-                <div class="provider-item">xAI</div>
-                <div class="provider-item">Groq</div>
-                <div class="provider-item">OpenRouter</div>
-                <div class="provider-item">NVIDIA NIM</div>
-                <div class="provider-item">Ollama</div>
-            </div>
-        </div>
-    </section>
+        <!-- ========== 02. Core Capabilities Bento Grid ========== -->
+        <section class="section section-border" id="capabilities" aria-labelledby="capabilitiesHeading">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-kicker">02. Capabilities</p>
+                    <h2 id="capabilitiesHeading" class="section-title">Built for serious builders, free of clutter</h2>
+                    <p class="section-desc">
+                        Every workflow tool you need to switch models, attach context, save presets, and keep your API keys strictly on your own device.
+                    </p>
+                </div>
 
-    <!-- ========== Features Section ========== -->
-    <section class="features" id="features" aria-label="Sednium Oorty features">
-        <div class="container">
-            <div class="section-header fade-in">
-                <span class="section-tag">Features</span>
-                <h2 class="section-title">Built for Serious Builders</h2>
-                <p class="section-desc">Everything you need to chat, code, and create with AI at the highest level.</p>
-            </div>
-            <div class="features-grid fade-in">
-                <article class="feature-card">
-                    <div class="feature-icon" aria-hidden="true">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="10"/>
-                            <path d="M12 6v6l4 2"/>
-                        </svg>
-                    </div>
-                    <h3>Multi-Model Orchestration</h3>
-                    <p>Seamlessly switch between and combine outputs from multiple AI models using the proprietary Sednium Rosette API key for optimal results.</p>
-                </article>
-                <article class="feature-card">
-                    <div class="feature-icon" aria-hidden="true">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M14 2l6 6v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8z"/>
-                            <path d="M14 2v6h6"/>
-                            <path d="M8 13h8"/>
-                            <path d="M8 17h5"/>
-                        </svg>
-                    </div>
-                    <h3>Multi-Provider Support</h3>
-                    <p>Connect to Google Gemini, OpenAI, Anthropic, xAI, Groq, OpenRouter, NVIDIA NIM, Ollama, and browser-native models all in one place.</p>
-                </article>
-                <article class="feature-card">
-                    <div class="feature-icon" aria-hidden="true">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                            <path d="M2 17l10 5 10-5"/>
-                            <path d="M2 12l10 5 10-5"/>
-                        </svg>
-                    </div>
-                    <h3>Specialized Chat Modes</h3>
-                    <p>Quick Mode for speed, Thinking Mode for deep analysis, and Coding Mode for elite software architecture and clean code generation.</p>
-                </article>
-                <article class="feature-card">
-                    <div class="feature-icon" aria-hidden="true">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 20h9"/>
-                            <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
-                        </svg>
-                    </div>
-                    <h3>Custom System Instructions</h3>
-                    <p>Fine-tune AI behavior by appending custom system instructions on top of any Chat Mode for personalized responses that match your workflow.</p>
-                </article>
-                <article class="feature-card">
-                    <div class="feature-icon" aria-hidden="true">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                            <path d="M22 6l-10 7L2 6"/>
-                        </svg>
-                    </div>
-                    <h3>Attachments & Context</h3>
-                    <p>Add files and images directly into the chat context. Let AI analyze documents, understand visuals, and provide richer responses.</p>
-                </article>
-                <article class="feature-card">
-                    <div class="feature-icon" aria-hidden="true">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
-                            <path d="M10 15l-5-5 1.41-1.41L10 12.17l7.59-7.59L19 6l-9 9z"/>
-                        </svg>
-                    </div>
-                    <h3>Configuration Presets</h3>
-                    <p>Save your favorite setups (Provider + Model + Chat Mode + System Instructions) as presets for rapid switching between workflows.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== How It Works ========== -->
-    <section class="how-it-works" id="how-it-works" aria-label="How Sednium Oorty works">
-        <div class="container">
-            <div class="section-header fade-in">
-                <span class="section-tag">How It Works</span>
-                <h2 class="section-title">Three Steps to AI Freedom</h2>
-            </div>
-            <ol class="steps fade-in">
-                <li class="step">
-                    <div class="step-number" aria-hidden="true">01</div>
-                    <div class="step-content">
-                        <h3>Connect Your API Keys</h3>
-                        <p>Add your API keys from Google, OpenAI, Anthropic, or any supported provider. Your keys are stored locally and never touch our servers.</p>
-                    </div>
-                </li>
-                <li class="step">
-                    <div class="step-number" aria-hidden="true">02</div>
-                    <div class="step-content">
-                        <h3>Choose Your Mode</h3>
-                        <p>Select Quick, Thinking, or Coding mode. Add custom system instructions to personalize the AI's behavior for your specific needs.</p>
-                    </div>
-                </li>
-                <li class="step">
-                    <div class="step-number" aria-hidden="true">03</div>
-                    <div class="step-content">
-                        <h3>Chat & Create</h3>
-                        <p>Start chatting with world-class AI models. Attach files, save presets, and manage your conversation history effortlessly.</p>
-                    </div>
-                </li>
-            </ol>
-        </div>
-    </section>
-
-    <!-- ========== Chat Modes ========== -->
-    <section class="modes-section" aria-label="Sednium Oorty chat modes">
-        <div class="container">
-            <div class="section-header fade-in">
-                <span class="section-tag">Chat Modes</span>
-                <h2 class="section-title">Tailored for Every Task</h2>
-            </div>
-            <div class="modes-grid fade-in">
-                <article class="mode-card">
-                    <div class="mode-header">
-                        <div class="mode-icon quick" aria-hidden="true">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                <div class="bento-grid">
+                    <article class="card card-wide">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="9"></circle>
+                                <path d="M12 3v4M12 17v4M3 12h4M17 12h4"></path>
+                                <circle cx="12" cy="12" r="2.5"></circle>
                             </svg>
                         </div>
-                        <h3>Quick Mode</h3>
-                    </div>
-                    <p>Maximal speed, precision, and brevity. Perfect for rapid brainstorming, quick answers, and efficient task completion.</p>
-                </article>
-                <article class="mode-card">
-                    <div class="mode-header">
-                        <div class="mode-icon thinking" aria-hidden="true">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <circle cx="12" cy="12" r="10"/>
-                                <path d="M12 16v-4"/>
-                                <path d="M12 8h.01"/>
-                            </svg>
-                        </div>
-                        <h3>Thinking Mode</h3>
-                    </div>
-                    <p>Deep, rigorous chain-of-thought analytical reasoning. Ideal for complex problem-solving, research, and detailed analysis.</p>
-                </article>
-                <article class="mode-card">
-                    <div class="mode-header">
-                        <div class="mode-icon coding" aria-hidden="true">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M8 9l-3 3 3 3"/>
-                                <path d="M16 9l3 3-3 3"/>
-                                <path d="M14 4l-4 16"/>
-                            </svg>
-                        </div>
-                        <h3>Coding Mode</h3>
-                    </div>
-                    <p>Elite software architect mode. Writes clean, robust, and highly optimized code with deep understanding of best practices.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== Local AI & Hugging Face ========== -->
-    <section class="local-ai" id="local-ai" aria-label="Local AI and Hugging Face support in Sednium Oorty">
-        <div class="container">
-            <div class="section-header fade-in">
-                <span class="section-tag">Local AI</span>
-                <h2 class="section-title">Run AI on Your Own Machine</h2>
-                <p class="section-desc">Sednium Oorty brings the power of local AI and Hugging Face models right to your desktop.</p>
-            </div>
-            <div class="local-ai-content">
-                <div class="local-ai-grid fade-in">
-                    <article class="local-ai-card">
-                        <div class="local-ai-icon" aria-hidden="true">
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-                        </div>
-                        <h3>Local AI Models</h3>
-                        <p>Run open-source models directly on your hardware. No API keys, no internet dependency, complete privacy. Supports Ollama, LM Studio, and more.</p>
+                        <h3>Multi-Model Orchestration via Rosette</h3>
+                        <p>
+                            Connect your Sednium Rosette Gateway key to route prompts intelligently, combine model strengths, and run automatic failover cascades across up to five models in concert.
+                        </p>
                     </article>
-                    <article class="local-ai-card">
-                        <div class="local-ai-icon hf" aria-hidden="true">
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+
+                    <article class="card card-wide">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+                                <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                            </svg>
                         </div>
-                        <h3>Hugging Face</h3>
-                        <p>Access the largest open-source model hub directly from Oorty. Download, cache, and run any compatible Hugging Face model with a single click.</p>
+                        <h3>Private BYOK &amp; Local Storage</h3>
+                        <p>
+                            Bring your own API keys with zero markup and zero server relay. Keys and conversation history stay encrypted locally in your browser or desktop vault—never uploaded to Sednium servers.
+                        </p>
                     </article>
-                    <article class="local-ai-card">
-                        <div class="local-ai-icon" aria-hidden="true">
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
                         </div>
-                        <h3>Multi-Agent Orchestration</h3>
-                        <p>Leverage the power of Rosette to orchestrate multiple AI agents working in concert. Agents collaborate, delegate, and reason together to solve complex tasks.</p>
+                        <h3>8+ AI Providers</h3>
+                        <p>
+                            Switch seamlessly between Google Gemini, OpenAI, Anthropic, xAI, Groq, OpenRouter, NVIDIA NIM, and local Ollama instances without changing tabs.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 20h9"></path>
+                                <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                            </svg>
+                        </div>
+                        <h3>Custom System Instructions</h3>
+                        <p>
+                            Append tailored architectural rules, tone guidelines, or repository conventions on top of Quick, Thinking, or Coding mode.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"></path>
+                            </svg>
+                        </div>
+                        <h3>Attachments &amp; Context</h3>
+                        <p>
+                            Drop source files, documentation, and screenshots directly into any thread for grounded visual and document analysis.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="4" y1="21" x2="4" y2="14"></line>
+                                <line x1="4" y1="10" x2="4" y2="3"></line>
+                                <line x1="12" y1="21" x2="12" y2="12"></line>
+                                <line x1="12" y1="8" x2="12" y2="3"></line>
+                                <line x1="20" y1="21" x2="20" y2="16"></line>
+                                <line x1="20" y1="12" x2="20" y2="3"></line>
+                            </svg>
+                        </div>
+                        <h3>Configuration Presets</h3>
+                        <p>
+                            Save complete combinations of Provider, Model, Chat Mode, and System Instructions into one-click presets for rapid context switching.
+                        </p>
                     </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ========== Testimonials ========== -->
-    <section class="testimonials" id="testimonials" aria-label="Sednium Oorty user testimonials">
-        <div class="container">
-            <div class="section-header fade-in">
-                <span class="section-tag">Testimonials</span>
-                <h2 class="section-title">Loved by Developers</h2>
-            </div>
-            <div class="testimonials-grid fade-in">
-                <blockquote class="testimonial-card">
-                    <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <p class="testimonial-text">"Sednium Oorty completely transformed my interaction with AI models. The ability to switch between providers and modes seamlessly is a game-changer for software engineers."</p>
-                    <footer class="testimonial-author">
-                        <div class="testimonial-avatar" aria-hidden="true">JD</div>
-                        <div>
-                            <p class="testimonial-name">James Davidson</p>
-                            <p class="testimonial-role">Software Engineer</p>
-                        </div>
-                    </footer>
-                </blockquote>
-                <blockquote class="testimonial-card">
-                    <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <p class="testimonial-text">"The coding mode is incredibly powerful. It feels like having a senior developer pair-programming with you 24/7. The code quality is outstanding."</p>
-                    <footer class="testimonial-author">
-                        <div class="testimonial-avatar" aria-hidden="true">SK</div>
-                        <div>
-                            <p class="testimonial-name">Sarah Kim</p>
-                            <p class="testimonial-role">Freelance Developer</p>
-                        </div>
-                    </footer>
-                </blockquote>
-                <blockquote class="testimonial-card">
-                    <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <p class="testimonial-text">"I've tried many AI chat interfaces, but Sednium Oorty's multi-model orchestration is on another level. The Rosette integration is brilliant."</p>
-                    <footer class="testimonial-author">
-                        <div class="testimonial-avatar" aria-hidden="true">MR</div>
-                        <div>
-                            <p class="testimonial-name">Michael Roberts</p>
-                            <p class="testimonial-role">Tech Lead</p>
-                        </div>
-                    </footer>
-                </blockquote>
-            </div>
-        </div>
-    </section>
+        <!-- ========== 03. Local AI & Comparison ========== -->
+        <section class="section section-border" id="local-ai" aria-labelledby="localAiHeading">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-kicker">03. Local AI &amp; Edge Intelligence</p>
+                    <h2 id="localAiHeading" class="section-title">Run sovereign AI on your own hardware</h2>
+                    <p class="section-desc">
+                        Like the Oort Cloud orbiting at the edge of the system, Oorty runs where your work lives—offline on your laptop or mobile device, or bridged to cloud frontier models when needed.
+                    </p>
+                </div>
 
-    <!-- ========== FAQ Section ========== -->
-    <section class="faq" id="faq" aria-label="Frequently asked questions about Sednium Oorty">
-        <div class="container">
-            <div class="section-header fade-in">
-                <span class="section-tag">FAQ</span>
-                <h2 class="section-title">Frequently Asked Questions</h2>
-            </div>
-            <div class="faq-list fade-in">
-                <div class="faq-item" id="faq-1">
-                    <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1">
-                        <span>What is Sednium Oorty and how does it work?</span>
-                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 5v14"/>
-                            <path d="M5 12h14"/>
-                        </svg>
-                    </button>
-                    <div class="faq-answer" role="region" id="faq-answer-1" aria-labelledby="faq-1">
-                        <p>Sednium Oorty is a multi-model AI chat and coding orchestration platform. It allows you to connect to multiple AI providers (OpenAI, Google, Anthropic, etc.) and use their models through a single, unified interface. You bring your own API keys and can switch between models and specialized chat modes instantly.</p>
-                    </div>
-                </div>
-                <div class="faq-item" id="faq-2">
-                    <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
-                        <span>Do I need to pay for API usage separately?</span>
-                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 5v14"/>
-                            <path d="M5 12h14"/>
-                        </svg>
-                    </button>
-                    <div class="faq-answer" role="region" id="faq-answer-2" aria-labelledby="faq-2">
-                        <p>Yes, Oorty is a client that connects to AI providers using your own API keys. You are responsible for the API usage costs from each provider. However, this means you only pay for what you use and get direct access to the latest models without any markup.</p>
-                    </div>
-                </div>
-                <div class="faq-item" id="faq-3">
-                    <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">
-                        <span>Is my data safe with Sednium Oorty?</span>
-                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 5v14"/>
-                            <path d="M5 12h14"/>
-                        </svg>
-                    </button>
-                    <div class="faq-answer" role="region" id="faq-answer-3" aria-labelledby="faq-3">
-                        <p>Absolutely. Your API keys are stored locally on your device and are never sent to our servers. Your conversations are processed directly through the AI providers you connect to. Sednium prioritizes your privacy and data security at every level.</p>
-                    </div>
-                </div>
-                <div class="faq-item" id="faq-4">
-                    <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4">
-                        <span>What is the Sednium Rosette API?</span>
-                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 5v14"/>
-                            <path d="M5 12h14"/>
-                        </svg>
-                    </button>
-                    <div class="faq-answer" role="region" id="faq-answer-4" aria-labelledby="faq-4">
-                        <p>Sednium Rosette is our proprietary API that powers the multi-model orchestration feature in Oorty. It enables intelligent routing and combination of multiple AI models to deliver the best possible responses for chat and coding tasks.</p>
-                    </div>
-                </div>
-                <div class="faq-item" id="faq-5">
-                    <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5">
-                        <span>Can I use Sednium Oorty for commercial projects?</span>
-                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 5v14"/>
-                            <path d="M5 12h14"/>
-                        </svg>
-                    </button>
-                    <div class="faq-answer" role="region" id="faq-answer-5" aria-labelledby="faq-5">
-                        <p>Yes! Sednium Oorty is designed for both personal and commercial use. Whether you are a solo developer, a small team, or an enterprise, Oorty scales to meet your AI orchestration needs.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== Contact Section ========== -->
-    <section class="contact" id="contact" aria-label="Contact Sednium Oorty support">
-        <div class="container">
-            <div class="section-header fade-in">
-                <span class="section-tag">Contact</span>
-                <h2 class="section-title">Get in Touch</h2>
-                <p class="section-desc">Have questions about Sednium Oorty? We'd love to hear from you.</p>
-            </div>
-            <div class="contact-grid">
-                <div class="contact-info fade-in">
-                    <div class="contact-card">
-                        <div class="contact-icon" aria-hidden="true">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                                <path d="M22 6l-10 7L2 6"/>
+                <div class="three-col-grid">
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
                             </svg>
                         </div>
-                        <h4>Email</h4>
-                        <a href="mailto:support@sednium.com">support@sednium.com</a>
-                    </div>
-                    <div class="contact-card">
-                        <div class="contact-icon" aria-hidden="true">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.05c-2.44-2.13-5.06-3.08-5.06-3.08s1.5-.5 2.25-1.5S12 6 12 5a6 6 0 0 0-6 6c0 1 .5 2 1.25 3S10 13 10 13"/>
+                        <h3>Ollama, LM Studio &amp; GGUF</h3>
+                        <p>
+                            Run open-weight models locally with zero API fees and zero internet dependency. Connect Ollama, LM Studio, or on-device GGUF and LiteRT runtimes directly.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
                             </svg>
                         </div>
-                        <h4>GitHub</h4>
-                        <a href="https://github.com/CoderBhoid" target="_blank" rel="noopener">github.com/CoderBhoid</a>
-                    </div>
-                    <div class="contact-card">
-                        <div class="contact-icon" aria-hidden="true">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                                <circle cx="12" cy="12" r="10"/>
-                                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
-                                <path d="M12 17h.01"/>
+                        <h3>Hugging Face Hub</h3>
+                        <p>
+                            Discover, cache, and run compatible open-source models from the Hugging Face ecosystem inside the same unified chat interface.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
                             </svg>
                         </div>
-                        <h4>Support</h4>
-                        <p>For technical support and inquiries</p>
+                        <h3>MCP &amp; Markdown Vaults</h3>
+                        <p>
+                            Organize chats in portable, Obsidian-compatible Markdown vaults and pair models with MCP workflows and local LAN sync.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- Clean Architectural Comparison Table (matching ai.sednium.com) -->
+                <div class="table-wrap" role="region" aria-label="Comparison between Sednium Oorty and alternatives" tabindex="0">
+                    <table class="compare-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Capability</th>
+                                <th scope="col" class="col-highlight">Sednium Oorty</th>
+                                <th scope="col">Single-Vendor Chat</th>
+                                <th scope="col">Hosted Wrappers</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">API key storage</th>
+                                <td class="col-highlight">Local device only</td>
+                                <td>Vendor account</td>
+                                <td>Third-party server</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Switch between 8+ providers</th>
+                                <td class="col-highlight">Instant mid-thread</td>
+                                <td>Locked to one vendor</td>
+                                <td>Partial / subscription</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Offline local models (Ollama / GGUF)</th>
+                                <td class="col-highlight">Built in natively</td>
+                                <td>Not supported</td>
+                                <td>Rarely supported</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Multi-agent routing (Rosette)</th>
+                                <td class="col-highlight">Consensus &amp; failover</td>
+                                <td>Single model</td>
+                                <td>Extra paid tier</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Platform markup</th>
+                                <td class="col-highlight">Free, zero markup</td>
+                                <td>$20+/mo per vendor</td>
+                                <td>Monthly fee + markup</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 04. How It Works ========== -->
+        <section class="section section-border" id="workflow" aria-labelledby="workflowHeading">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-kicker">04. How It Works</p>
+                    <h2 id="workflowHeading" class="section-title">Up and running in three steps</h2>
+                    <p class="section-desc">
+                        No account wall, no vendor lock-in. Connect your preferred endpoints and start building immediately.
+                    </p>
+                </div>
+
+                <ol class="step-list">
+                    <li class="step-row">
+                        <span class="step-index">Step 01</span>
+                        <div class="step-body">
+                            <h3>Connect your API keys or local runtime</h3>
+                            <p>Add keys from Google Gemini, OpenAI, Anthropic, Groq, or point Oorty at your local Ollama or LM Studio port. Everything remains stored on your device.</p>
+                        </div>
+                    </li>
+                    <li class="step-row">
+                        <span class="step-index">Step 02</span>
+                        <div class="step-body">
+                            <h3>Choose a chat mode and preset</h3>
+                            <p>Pick Quick, Thinking, or Coding mode, layer custom system instructions, and save your favorite combinations as reusable presets.</p>
+                        </div>
+                    </li>
+                    <li class="step-row">
+                        <span class="step-index">Step 03</span>
+                        <div class="step-body">
+                            <h3>Chat, attach context, and orchestrate</h3>
+                            <p>Attach files and images, switch models on the fly, or enable Sednium Rosette to route complex coding prompts across multiple agents.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ========== 05. Developer Voices & FAQ ========== -->
+        <section class="section section-border" id="faq" aria-labelledby="faqHeading">
+            <div class="container">
+                <div class="testimonials-band" aria-label="Developer feedback">
+                    <div class="three-col-grid">
+                        <blockquote class="quote-card">
+                            <p class="quote-text">&ldquo;Switching between Gemini, Claude, and local Ollama in the same session without copying prompts around completely changed my daily engineering loop.&rdquo;</p>
+                            <footer class="quote-author">
+                                <span class="quote-name">James Davidson</span>
+                                <span class="quote-role">Software Engineer</span>
+                            </footer>
+                        </blockquote>
+                        <blockquote class="quote-card">
+                            <p class="quote-text">&ldquo;Coding Mode paired with custom system instructions consistently produces clean, production-ready diffs without the usual boilerplate drift.&rdquo;</p>
+                            <footer class="quote-author">
+                                <span class="quote-name">Sarah Kim</span>
+                                <span class="quote-role">Independent Developer</span>
+                            </footer>
+                        </blockquote>
+                        <blockquote class="quote-card">
+                            <p class="quote-text">&ldquo;Keeping API keys strictly local while orchestrating multi-model reviews through Rosette hits the exact privacy and power balance our team wanted.&rdquo;</p>
+                            <footer class="quote-author">
+                                <span class="quote-name">Michael Roberts</span>
+                                <span class="quote-role">Tech Lead</span>
+                            </footer>
+                        </blockquote>
                     </div>
                 </div>
-                <form class="contact-form fade-in" id="contactForm" novalidate>
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name">
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email">
-                    </div>
-                    <div class="form-group">
-                        <label for="subject">Subject</label>
-                        <select id="subject" name="subject" required>
-                            <option value="" disabled selected>Choose a subject</option>
-                            <option value="general">General Inquiry</option>
-                            <option value="support">Technical Support</option>
-                            <option value="feature">Feature Request</option>
-                            <option value="billing">Billing</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
-                </form>
-            </div>
-        </div>
-    </section>
 
-    <!-- ========== CTA Section ========== -->
-    <section class="cta" aria-label="Start using Sednium Oorty">
-        <div class="container">
-            <div class="cta-content fade-in">
-                <h2>Ready to Experience the Future of AI?</h2>
-                <p>Join thousands of developers and creators who trust Sednium Oorty for their AI-powered workflows.</p>
-                <div class="cta-actions">
-                    <a href="https://oorty.sednium.com" class="btn btn-large btn-primary" rel="noopener">Launch Sednium Oorty Now</a>
+                <div class="section-header faq-header">
+                    <p class="section-kicker">05. Frequently Asked Questions</p>
+                    <h2 id="faqHeading" class="section-title">Clear answers before you launch</h2>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" id="faq-btn-1" aria-expanded="false" aria-controls="faq-panel-1">
+                            <span>What is Sednium Oorty and why is it named after the Oort Cloud?</span>
+                            <span class="faq-indicator" aria-hidden="true">[ + ]</span>
+                        </button>
+                        <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+                            <div class="faq-panel-inner">
+                                <p>Sednium Oorty is a multi-model AI chat and coding orchestration platform. Just as the Oort Cloud forms a vast outer sphere surrounding the solar system, Oorty surrounds your workflow with a unified shell connecting cloud APIs, local models, and multi-agent tools in one interface.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2">
+                            <span>Do I pay separately for cloud API usage?</span>
+                            <span class="faq-indicator" aria-hidden="true">[ + ]</span>
+                        </button>
+                        <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+                            <div class="faq-panel-inner">
+                                <p>Yes. Oorty is free and lets you bring your own API keys directly from OpenAI, Google, Anthropic, Groq, OpenRouter, and others. You pay providers directly with zero markup—or run local Ollama and GGUF models completely free on your own machine.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3">
+                            <span>Are my API keys and chat history private?</span>
+                            <span class="faq-indicator" aria-hidden="true">[ + ]</span>
+                        </button>
+                        <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+                            <div class="faq-panel-inner">
+                                <p>Yes. Your API keys and chat history are stored locally on your device and are never transmitted to Sednium servers. Cloud requests go directly to the AI providers you configure, and local requests stay strictly on localhost.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4">
+                            <span>What is the Sednium Rosette Gateway?</span>
+                            <span class="faq-indicator" aria-hidden="true">[ + ]</span>
+                        </button>
+                        <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+                            <div class="faq-panel-inner">
+                                <p>Sednium Rosette is our decentralized multi-model orchestration gateway. Inside Oorty, it enables dynamic leader election, collaborator review, semantic caching, and automatic failover waterfalls across providers.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-trigger" id="faq-btn-5" aria-expanded="false" aria-controls="faq-panel-5">
+                            <span>Can I use Sednium Oorty for commercial work?</span>
+                            <span class="faq-indicator" aria-hidden="true">[ + ]</span>
+                        </button>
+                        <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+                            <div class="faq-panel-inner">
+                                <p>Yes. Sednium Oorty is built for solo builders, engineering teams, and commercial projects alike—with full control over which model providers and local runtimes process your code.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
+        <!-- ========== 06. Contact & Support ========== -->
+        <section class="section section-border" id="contact" aria-labelledby="contactHeading">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-kicker">06. Contact</p>
+                    <h2 id="contactHeading" class="section-title">Get in touch with Sednium</h2>
+                    <p class="section-desc">
+                        Questions about local model setup, Rosette integration, or team workflows? Reach out directly.
+                    </p>
+                </div>
+
+                <div class="contact-layout">
+                    <div class="contact-details">
+                        <div class="contact-row">
+                            <h3>Email Support</h3>
+                            <p>Direct technical help and partnership inquiries.</p>
+                            <a href="mailto:support@sednium.com" class="inline-link">support@sednium.com &rarr;</a>
+                        </div>
+                        <div class="contact-row">
+                            <h3>Open Source on GitHub</h3>
+                            <p>Inspect releases, report bugs, or contribute to Oorty and Sednium research tools.</p>
+                            <a href="https://github.com/Sednium-Technologies/OORTY" class="inline-link" target="_blank" rel="noopener noreferrer">github.com/Sednium-Technologies/OORTY &#8599;</a>
+                        </div>
+                        <div class="contact-row">
+                            <h3>Sednium Ecosystem</h3>
+                            <p>Explore AIF encrypted memory, Rosette Gateway, and Kryptonide.</p>
+                            <a href="https://sednium.com" class="inline-link" target="_blank" rel="noopener noreferrer">sednium.com &#8599;</a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm" novalidate aria-label="Contact Sednium Oorty">
+                        <div class="form-field">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required aria-describedby="nameError">
+                            <p class="field-error" id="nameError" role="alert"></p>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@domain.com" autocomplete="email" required aria-describedby="emailError">
+                            <p class="field-error" id="emailError" role="alert"></p>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="subject">Topic</label>
+                            <select id="subject" name="subject" required aria-describedby="subjectError">
+                                <option value="">Select a topic</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="support">Technical Support</option>
+                                <option value="local-ai">Local AI &amp; Ollama Setup</option>
+                                <option value="rosette">Rosette Orchestration</option>
+                            </select>
+                            <p class="field-error" id="subjectError" role="alert"></p>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us how we can help..." required aria-describedby="messageError"></textarea>
+                            <p class="field-error" id="messageError" role="alert"></p>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full btn-lg">Send Message</button>
+                        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== Closing CTA ========== -->
+        <section class="section closing-cta" aria-labelledby="closingHeading">
+            <div class="container closing-cta-inner">
+                <h2 id="closingHeading" class="closing-title">Every model, one calm workspace.</h2>
+                <p class="closing-desc">Start chatting for free with your own keys or local models—no account required.</p>
+                <div class="closing-actions">
+                    <a href="https://oorty.sednium.com" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+                        <span>Launch Sednium Oorty</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- ========== Footer ========== -->
-    <footer class="footer" role="contentinfo">
+    <!-- ========== Quiet Editorial Footer ========== -->
+    <footer class="site-footer" role="contentinfo">
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <a href="#" class="footer-logo" aria-label="Sednium Oorty — Home">
-                        <img src="assets/logo.jpg" alt="Sednium Oorty" class="footer-logo-img" width="36" height="36">
-                        <span>Oorty</span>
+                    <a href="#top" class="brand" aria-label="Sednium Oorty home">
+                        <img src="/assets/logo.jpg" alt="" class="brand-icon" width="26" height="26" decoding="async" referrerpolicy="no-referrer">
+                        <span class="brand-name">Oorty</span>
                     </a>
-                    <p class="footer-desc">Sednium Oorty — Multi-model AI chat and coding orchestration platform. Built by Sednium.</p>
-                    <div class="footer-socials">
-                        <a href="https://github.com/CoderBhoid" target="_blank" rel="noopener" aria-label="Sednium Oorty on GitHub">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
-                        </a>
-                    </div>
+                    <p class="footer-summary">
+                        Local-first multi-model AI chat and coding orchestration platform by Sednium Technologies.
+                    </p>
+                    <p class="footer-contact">
+                        Contact: <a href="mailto:support@sednium.com">support@sednium.com</a>
+                    </p>
                 </div>
-                <nav class="footer-links" aria-label="Product links">
-                    <h4>Product</h4>
+
+                <nav class="footer-col" aria-label="Product links">
+                    <h2>Product</h2>
                     <ul>
-                        <li><a href="#features">Features</a></li>
+                        <li><a href="#modes">Chat Modes</a></li>
+                        <li><a href="#capabilities">Capabilities</a></li>
                         <li><a href="#local-ai">Local AI</a></li>
-                        <li><a href="https://oorty.sednium.com">Launch App</a></li>
+                        <li><a href="https://oorty.sednium.com" target="_blank" rel="noopener noreferrer">Launch App</a></li>
                     </ul>
                 </nav>
-                <nav class="footer-links" aria-label="Resource links">
-                    <h4>Resources</h4>
+
+                <nav class="footer-col" aria-label="Sednium ecosystem">
+                    <h2>Ecosystem</h2>
                     <ul>
-                        <li><a href="#faq">FAQ</a></li>
-                        <li><a href="mailto:support@sednium.com">Support</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="https://sednium.com" target="_blank" rel="noopener noreferrer">Sednium Technologies</a></li>
+                        <li><a href="https://ai.sednium.com" target="_blank" rel="noopener noreferrer">AIF Memory Format</a></li>
+                        <li><a href="https://rosette.sednium.com" target="_blank" rel="noopener noreferrer">Rosette Gateway</a></li>
+                        <li><a href="https://github.com/Sednium-Technologies/OORTY" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
                     </ul>
                 </nav>
-                <nav class="footer-links" aria-label="Legal links">
-                    <h4>Legal</h4>
+
+                <nav class="footer-col" aria-label="Legal links">
+                    <h2>Legal</h2>
                     <ul>
-                        <li><a href="#" onclick="showTerms(event)">Terms & Conditions</a></li>
-                        <li><a href="#" onclick="showPrivacy(event)">Privacy Policy</a></li>
+                        <li><button type="button" class="footer-modal-btn" data-open-modal="termsModal">Terms of Service</button></li>
+                        <li><button type="button" class="footer-modal-btn" data-open-modal="privacyModal">Privacy Policy</button></li>
                     </ul>
                 </nav>
             </div>
+
             <div class="footer-bottom">
-                <p>&copy; <span id="currentYear"></span> Sednium Oorty by Sednium. All rights reserved.</p>
-                <p class="footer-made">Made with care for AI enthusiasts worldwide.</p>
+                <p>Sednium Oorty &middot; &copy; <span id="currentYear">2026</span> Sednium Technologies. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <button type="button" class="footer-modal-btn" data-open-modal="termsModal">Terms</button>
+                    <span aria-hidden="true">&middot;</span>
+                    <button type="button" class="footer-modal-btn" data-open-modal="privacyModal">Privacy</button>
+                </div>
             </div>
         </div>
     </footer>
 
-    <!-- ========== Terms Modal ========== -->
-    <div class="modal" id="termsModal" role="dialog" aria-labelledby="termsTitle" aria-modal="true">
-        <div class="modal-content">
+    <!-- ========== Accessible Terms Modal ========== -->
+    <div class="modal-backdrop" id="termsModal" role="dialog" aria-modal="true" aria-labelledby="termsTitle" hidden>
+        <div class="modal-dialog" tabindex="-1">
             <div class="modal-header">
-                <h2 id="termsTitle">Terms & Conditions</h2>
-                <button class="modal-close" onclick="closeModal('termsModal')" aria-label="Close modal">&times;</button>
+                <h2 id="termsTitle">Terms of Service</h2>
+                <button type="button" class="modal-close" data-close-modal aria-label="Close Terms of Service">&times;</button>
             </div>
             <div class="modal-body">
                 <h3>1. Acceptance of Terms</h3>
-                <p>By accessing and using Sednium Oorty, you accept and agree to be bound by the terms and conditions of this agreement.</p>
+                <p>By accessing and using Sednium Oorty, you agree to be bound by these Terms of Service.</p>
                 <h3>2. Description of Service</h3>
-                <p>Sednium Oorty is a multi-model AI chat and coding orchestration platform that allows users to connect to various AI providers through their own API keys.</p>
-                <h3>3. User Responsibilities</h3>
-                <p>Users are responsible for maintaining the confidentiality of their API keys and for all activities that occur under their account.</p>
-                <h3>4. API Usage</h3>
-                <p>Users are responsible for any fees incurred through API usage with third-party providers. Sednium Oorty is a client interface and does not control provider pricing.</p>
-                <h3>5. Limitation of Liability</h3>
-                <p>Sednium Oorty and its creators shall not be liable for any direct, indirect, incidental, or consequential damages arising from the use of the service.</p>
-                <h3>6. Modifications</h3>
-                <p>We reserve the right to modify these terms at any time. Continued use of the service constitutes acceptance of any changes.</p>
+                <p>Sednium Oorty is a local-first multi-model AI chat and coding orchestration client that connects to cloud providers using your own API keys or to local runtimes on your hardware.</p>
+                <h3>3. API Keys &amp; Third-Party Usage</h3>
+                <p>You are responsible for safeguarding your API keys and for any usage fees billed by third-party AI providers. Sednium Oorty adds no markup to third-party API calls.</p>
+                <h3>4. Limitation of Liability</h3>
+                <p>Sednium Technologies provides Oorty on an &ldquo;as-is&rdquo; basis and is not liable for indirect, incidental, or consequential damages resulting from use of the software.</p>
             </div>
         </div>
     </div>
 
-    <!-- ========== Privacy Modal ========== -->
-    <div class="modal" id="privacyModal" role="dialog" aria-labelledby="privacyTitle" aria-modal="true">
-        <div class="modal-content">
+    <!-- ========== Accessible Privacy Modal ========== -->
+    <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" hidden>
+        <div class="modal-dialog" tabindex="-1">
             <div class="modal-header">
                 <h2 id="privacyTitle">Privacy Policy</h2>
-                <button class="modal-close" onclick="closeModal('privacyModal')" aria-label="Close modal">&times;</button>
+                <button type="button" class="modal-close" data-close-modal aria-label="Close Privacy Policy">&times;</button>
             </div>
             <div class="modal-body">
-                <h3>1. Data Collection</h3>
-                <p>Sednium Oorty respects your privacy. We do not collect or store your API keys, conversation history, or personal data on our servers.</p>
-                <h3>2. Local Storage</h3>
-                <p>Your API keys and preferences are stored locally on your device. We do not have access to this information.</p>
-                <h3>3. Third-Party Services</h3>
-                <p>When you use Sednium Oorty to connect to AI providers, your data is sent directly to those providers according to their respective privacy policies.</p>
-                <h3>4. Security</h3>
-                <p>We implement industry-standard security measures to protect any data that may be processed through our servers.</p>
-                <h3>5. Cookies</h3>
-                <p>We use minimal cookies necessary for the functioning of our website and application.</p>
+                <h3>1. Zero Telemetry</h3>
+                <p>Sednium Oorty does not collect, sell, or store your API keys, prompts, or conversation transcripts on Sednium servers.</p>
+                <h3>2. Local Device Storage</h3>
+                <p>All preferences, presets, API keys, and chat vaults reside locally on your device. Clearing your local storage removes them permanently.</p>
+                <h3>3. Direct Provider Requests</h3>
+                <p>When using cloud models, prompts are sent directly from your client to the provider you select under that provider&rsquo;s privacy policy. When using local models, traffic never leaves your machine.</p>
             </div>
         </div>
     </div>
 
-    <!-- Toast notification -->
-    <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+    <!-- Accessible Live Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
-    <script src="js/script.js"></script>
+    <script type="module" src="/js/script.js"></script>
 </body>
 </html>
