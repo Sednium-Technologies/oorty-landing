@@ -11,6 +11,12 @@ import {
   getProvidersForMode,
   resolveSelectedProvider,
 } from './setup-catalog.js';
+import {
+  PLATFORM_ORDER,
+  PLATFORM_META,
+  detectClientPlatform,
+  fetchOortyReleases,
+} from './releases.js';
 
 // ============================================================================
 // 1. Oorty Logo + Oort Cloud ASCII Header Canvas Animation
@@ -687,7 +693,212 @@ function initModals() {
 }
 
 // ============================================================================
-// 8. Boot Immediately (Zero External CDN Blocking)
+// 8. Multi-Platform GitHub Release Downloader Modal
+// ============================================================================
+function initDownloader() {
+  const modal = document.getElementById('downloadModal');
+  const metaEl = document.getElementById('downloadMeta');
+  const recEl = document.getElementById('downloadRecommended');
+  const tabsEl = document.getElementById('downloadPlatformTabs');
+  const listEl = document.getElementById('downloadAssetList');
+  const prevEl = document.getElementById('downloadPreviousList');
+  if (!modal || !recEl || !tabsEl || !listEl || !prevEl) return;
+
+  const detected = detectClientPlatform(navigator.userAgent, navigator.platform);
+  let activeOs = detected.os;
+  let releaseState = null;
+  let hasFetchedLive = false;
+
+  function clearEl(el) {
+    while (el.firstChild) el.removeChild(el.firstChild);
+  }
+
+  function createEl(tag, className, text) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text !== undefined) el.textContent = text;
+    return el;
+  }
+
+  function renderRecommended(latest) {
+    clearEl(recEl);
+    if (!latest) return;
+
+    const candidates = latest.assetsByPlatform[detected.os] || [];
+    const primary = candidates[0] || latest.assets[0];
+    if (!primary) return;
+
+    const info = createEl('div', 'dl-hero-info');
+    info.appendChild(
+      createEl('span', 'dl-detected-pill', `Recommended for ${detected.label}`)
+    );
+    info.appendChild(createEl('div', 'dl-hero-title', primary.format));
+    info.appendChild(
+      createEl(
+        'div',
+        'dl-hero-meta',
+        `${latest.tag} · ${primary.name}${primary.sizeLabel ? ` · ${primary.sizeLabel}` : ''}`
+      )
+    );
+
+    const actions = createEl('div', 'dl-hero-actions');
+    const dlBtn = createEl('a', 'btn btn-primary btn-sm', `Download for ${detected.label}`);
+    dlBtn.href = primary.url;
+    dlBtn.setAttribute('download', '');
+    dlBtn.rel = 'noopener noreferrer';
+    actions.appendChild(dlBtn);
+
+    if (primary.sha256Url) {
+      const sha = createEl('a', 'dl-sha-link', 'SHA-256 checksum');
+      sha.href = primary.sha256Url;
+      sha.target = '_blank';
+      sha.rel = 'noopener noreferrer';
+      actions.appendChild(sha);
+    }
+
+    recEl.appendChild(info);
+    recEl.appendChild(actions);
+  }
+
+  function renderAssetList(latest) {
+    clearEl(listEl);
+    if (!latest) return;
+
+    const items = latest.assetsByPlatform[activeOs] || [];
+    if (!items.length) {
+      listEl.appendChild(
+        createEl(
+          'p',
+          'dl-subtitle',
+          `No ${PLATFORM_META[activeOs]?.label || activeOs} installer found in ${latest.tag}. Check previous versions below.`
+        )
+      );
+      return;
+    }
+
+    for (const item of items) {
+      const row = createEl('div', 'dl-item');
+      const info = createEl('div', 'dl-item-info');
+      info.appendChild(createEl('span', 'dl-item-format', item.format));
+      info.appendChild(
+        createEl(
+          'span',
+          'dl-item-file',
+          `${item.name}${item.sizeLabel ? ` (${item.sizeLabel})` : ''}`
+        )
+      );
+
+      const actions = createEl('div', 'dl-item-actions');
+      if (item.sha256Url) {
+        const sha = createEl('a', 'dl-sha-link', 'SHA-256');
+        sha.href = item.sha256Url;
+        sha.target = '_blank';
+        sha.rel = 'noopener noreferrer';
+        actions.appendChild(sha);
+      }
+      const btn = createEl('a', 'btn btn-ghost btn-sm', 'Download');
+      btn.href = item.url;
+      btn.setAttribute('download', '');
+      btn.rel = 'noopener noreferrer';
+      actions.appendChild(btn);
+
+      row.appendChild(info);
+      row.appendChild(actions);
+      listEl.appendChild(row);
+    }
+  }
+
+  function renderTabs(latest) {
+    clearEl(tabsEl);
+    for (const os of PLATFORM_ORDER) {
+      const meta = PLATFORM_META[os];
+      const count = latest?.assetsByPlatform[os]?.length || 0;
+      const btn = createEl('button', 'dl-tab', `${meta.label}${count ? ` (${count})` : ''}`);
+      btn.type = 'button';
+      btn.setAttribute('role', 'tab');
+      btn.setAttribute('aria-selected', String(os === activeOs));
+      btn.addEventListener('click', () => {
+        activeOs = os;
+        renderTabs(latest);
+        renderAssetList(latest);
+      });
+      tabsEl.appendChild(btn);
+    }
+  }
+
+  function renderPrevious(previous) {
+    clearEl(prevEl);
+    if (!previous.length) {
+      prevEl.appendChild(createEl('p', 'dl-subtitle', 'No earlier releases found on GitHub.'));
+      return;
+    }
+
+    for (const rel of previous) {
+      const card = createEl('div', 'dl-prev-card');
+      const top = createEl('div', 'dl-prev-top');
+      const titleLink = createEl('a', 'dl-prev-title', `${rel.name || rel.tag}`);
+      titleLink.href = rel.releaseUrl;
+      titleLink.target = '_blank';
+      titleLink.rel = 'noopener noreferrer';
+      top.appendChild(titleLink);
+      top.appendChild(
+        createEl('span', 'dl-prev-date', `${rel.tag}${rel.dateLabel ? ` · ${rel.dateLabel}` : ''}`)
+      );
+      card.appendChild(top);
+
+      const assetsWrap = createEl('div', 'dl-prev-assets');
+      for (const asset of rel.assets) {
+        const chip = createEl(
+          'a',
+          'dl-chip',
+          `${asset.format}${asset.sizeLabel ? ` · ${asset.sizeLabel}` : ''}`
+        );
+        chip.href = asset.url;
+        chip.setAttribute('download', '');
+        chip.rel = 'noopener noreferrer';
+        assetsWrap.appendChild(chip);
+      }
+      card.appendChild(assetsWrap);
+      prevEl.appendChild(card);
+    }
+  }
+
+  function renderAll(data) {
+    releaseState = data;
+    if (metaEl && data.latest) {
+      const datePart = data.latest.dateLabel ? ` · Released ${data.latest.dateLabel}` : '';
+      const srcPart = data.source === 'github' ? ' · Synced from GitHub' : '';
+      metaEl.textContent = `Latest: ${data.latest.tag}${datePart}${srcPart}`;
+    }
+    renderRecommended(data.latest);
+    renderTabs(data.latest);
+    renderAssetList(data.latest);
+    renderPrevious(data.previous || []);
+  }
+
+  async function ensureReleasesLoaded() {
+    if (!releaseState) {
+      const initial = await fetchOortyReleases(null);
+      renderAll(initial);
+    }
+    if (!hasFetchedLive) {
+      hasFetchedLive = true;
+      const live = await fetchOortyReleases();
+      if (live.source === 'github') {
+        renderAll(live);
+      }
+    }
+  }
+
+  document.querySelectorAll('[data-open-modal="downloadModal"]').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      ensureReleasesLoaded();
+    });
+  });
+}
+
+// ============================================================================
+// 9. Boot Immediately (Zero External CDN Blocking)
 // ============================================================================
 function init() {
   const yearEl = document.getElementById('currentYear');
@@ -699,6 +910,7 @@ function init() {
   initFaqAccordion();
   initContactForm();
   initModals();
+  initDownloader();
 }
 
 if (document.readyState === 'loading') {

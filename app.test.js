@@ -115,3 +115,28 @@ test('setup-catalog filters cloud and local providers per mode and resolves vali
   const fallback = resolveSelectedProvider('quick', 'local', 'groq');
   assert.equal(fallback?.id, 'ollama');
 });
+
+test('releases module detects OS, classifies installers, and separates previous versions', async () => {
+  const {
+    detectClientPlatform,
+    normalizeReleases,
+    FALLBACK_RELEASES_RAW,
+  } = await import('./js/releases.js');
+
+  assert.equal(detectClientPlatform('Mozilla/5.0 (Linux; Android 15; Pixel 9)').os, 'android');
+  assert.equal(detectClientPlatform('Mozilla/5.0 (Windows NT 10.0; Win64; x64)').os, 'windows');
+  assert.equal(detectClientPlatform('Mozilla/5.0 (X11; Linux x86_64)').os, 'linux');
+  assert.equal(detectClientPlatform('Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)').os, 'macos');
+
+  const normalized = normalizeReleases(FALLBACK_RELEASES_RAW);
+  assert.equal(normalized.latest?.tag, 'v3.5.0');
+  assert.equal(normalized.latest?.assetsByPlatform.android[0]?.format, 'Android APK');
+  assert.match(normalized.latest?.assetsByPlatform.android[0]?.sha256Url || '', /\.apk\.sha256$/);
+  assert.equal(normalized.latest?.assetsByPlatform.windows.length, 2);
+  assert.equal(normalized.latest?.assetsByPlatform.linux.length, 3);
+  assert.equal(normalized.latest?.assetsByPlatform.macos.length, 2);
+
+  assert.equal(normalized.previous.length, 1);
+  assert.equal(normalized.previous[0].tag, 'v3.14.0');
+  assert.equal(normalized.previous[0].assets.length, 3);
+});

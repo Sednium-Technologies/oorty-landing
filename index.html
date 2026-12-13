@@ -88,7 +88,7 @@
 
             <!-- Zone 3: 1 Primary CTA + Mobile Toggle -->
             <div class="header-cta">
-                <a href="https://oorty.sednium.com" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Launch App</a>
+                <button type="button" class="btn btn-primary btn-sm" data-open-modal="downloadModal">Launch App</button>
                 <button
                     type="button"
                     class="menu-toggle"
@@ -113,7 +113,7 @@
                 <a href="#faq" class="mobile-nav-link">FAQ</a>
                 <a href="#contact" class="mobile-nav-link">Contact</a>
                 <div class="mobile-nav-actions">
-                    <a href="https://oorty.sednium.com" class="btn btn-primary btn-full" target="_blank" rel="noopener noreferrer">Launch Oorty App</a>
+                    <button type="button" class="btn btn-primary btn-full" data-open-modal="downloadModal">Launch Oorty App</button>
                     <a href="https://github.com/Sednium-Technologies/OORTY" class="btn btn-ghost btn-full" target="_blank" rel="noopener noreferrer">View on GitHub</a>
                 </div>
             </div>
@@ -142,10 +142,10 @@
                     </p>
 
                     <div class="hero-actions">
-                        <a href="https://oorty.sednium.com" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+                        <button type="button" class="btn btn-primary btn-lg" data-open-modal="downloadModal">
                             <span>Launch Oorty</span>
                             <span aria-hidden="true">&rarr;</span>
-                        </a>
+                        </button>
                         <a href="https://github.com/Sednium-Technologies/OORTY" class="btn btn-ghost btn-lg" target="_blank" rel="noopener noreferrer">
                             <span>View on GitHub</span>
                             <span aria-hidden="true">&#8599;</span>
@@ -325,10 +325,10 @@
                                 <p class="connection-note" id="providerSetupNote">
                                     Paste your Google AI Studio API key in Oorty Settings. Supports fast Flash models for Quick Mode and long-context Pro models for deep analysis.
                                 </p>
-                                <a href="https://oorty.sednium.com" class="inline-link setup-launch-link" target="_blank" rel="noopener noreferrer">
+                                <button type="button" class="inline-link setup-launch-link footer-modal-btn" data-open-modal="downloadModal">
                                     <span id="setupLaunchLabel">Open Google Gemini in Oorty</span>
                                     <span aria-hidden="true">&rarr;</span>
-                                </a>
+                                </button>
                             </div>
                         </div>
                     </div>
@@ -745,10 +745,10 @@
                 <h2 id="closingHeading" class="closing-title">Every model, one calm workspace.</h2>
                 <p class="closing-desc">Start chatting for free with your own keys or local models—no account required.</p>
                 <div class="closing-actions">
-                    <a href="https://oorty.sednium.com" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+                    <button type="button" class="btn btn-primary btn-lg" data-open-modal="downloadModal">
                         <span>Launch Sednium Oorty</span>
                         <span aria-hidden="true">&rarr;</span>
-                    </a>
+                    </button>
                 </div>
             </div>
         </section>
@@ -777,7 +777,7 @@
                         <li><a href="#modes">Chat Modes</a></li>
                         <li><a href="#capabilities">Capabilities</a></li>
                         <li><a href="#local-ai">Local AI</a></li>
-                        <li><a href="https://oorty.sednium.com" target="_blank" rel="noopener noreferrer">Launch App</a></li>
+                        <li><button type="button" class="footer-modal-btn" data-open-modal="downloadModal">Launch App</button></li>
                     </ul>
                 </nav>
 
@@ -810,6 +810,36 @@
             </div>
         </div>
     </footer>
+
+    <!-- ========== Accessible Downloader Modal ========== -->
+    <div class="modal-backdrop" id="downloadModal" role="dialog" aria-modal="true" aria-labelledby="downloadTitle" hidden>
+        <div class="modal-dialog modal-dialog--wide" tabindex="-1">
+            <div class="modal-header">
+                <div>
+                    <h2 id="downloadTitle">Download Sednium Oorty</h2>
+                    <p class="dl-subtitle" id="downloadMeta">Fetching latest GitHub release&hellip;</p>
+                </div>
+                <button type="button" class="modal-close" data-close-modal aria-label="Close Downloader">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="dl-hero" id="downloadRecommended" aria-live="polite"></div>
+
+                <div class="dl-tabs" id="downloadPlatformTabs" role="tablist" aria-label="Choose operating system"></div>
+
+                <div class="dl-list" id="downloadAssetList" role="tabpanel"></div>
+
+                <section class="dl-prev-section" aria-labelledby="downloadPrevHeading">
+                    <div class="dl-prev-header">
+                        <h3 id="downloadPrevHeading">Previous Versions</h3>
+                        <a href="https://github.com/Sednium-Technologies/OORTY/releases" class="inline-link" target="_blank" rel="noopener noreferrer">
+                            All releases on GitHub <span aria-hidden="true">&#8599;</span>
+                        </a>
+                    </div>
+                    <div class="dl-prev-list" id="downloadPreviousList"></div>
+                </section>
+            </div>
+        </div>
+    </div>
 
     <!-- ========== Accessible Terms Modal ========== -->
     <div class="modal-backdrop" id="termsModal" role="dialog" aria-modal="true" aria-labelledby="termsTitle" hidden>
