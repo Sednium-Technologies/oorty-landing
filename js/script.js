@@ -697,7 +697,6 @@ function initModals() {
 // ============================================================================
 function initDownloader() {
   const modal = document.getElementById('downloadModal');
-  const metaEl = document.getElementById('downloadMeta');
   const recEl = document.getElementById('downloadRecommended');
   const tabsEl = document.getElementById('downloadPlatformTabs');
   const listEl = document.getElementById('downloadAssetList');
@@ -865,11 +864,6 @@ function initDownloader() {
 
   function renderAll(data) {
     releaseState = data;
-    if (metaEl && data.latest) {
-      const datePart = data.latest.dateLabel ? ` · Released ${data.latest.dateLabel}` : '';
-      const srcPart = data.source === 'github' ? ' · Synced from GitHub' : '';
-      metaEl.textContent = `Latest: ${data.latest.tag}${datePart}${srcPart}`;
-    }
     renderRecommended(data.latest);
     renderTabs(data.latest);
     renderAssetList(data.latest);
