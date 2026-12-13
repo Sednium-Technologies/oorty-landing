@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "node --check server.js && node --check js/script.js && node --check js/ascii-engine.js && node --check js/validation.js && node --check js/setup-catalog.js",
+    "build": "npm run lint && node -e \"import('node:fs').then(fs => { fs.rmSync('dist', { recursive: true, force: true }); fs.mkdirSync('dist', { recursive: true }); fs.cpSync('index.html', 'dist/index.html'); for (const dir of ['assets', 'css', 'js']) fs.cpSync(dir, 'dist/' + dir, { recursive: true }); fs.cpSync('public', 'dist', { recursive: true }); })\"",
     "lint": "node --check server.js && node --check js/script.js && node --check js/ascii-engine.js && node --check js/validation.js && node --check js/setup-catalog.js"
   },
   "dependencies": {

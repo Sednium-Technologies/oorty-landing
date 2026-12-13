@@ -35,12 +35,15 @@ export function createApp() {
   return app;
 }
 
+const app = createApp();
+
 if (process.argv[1] && path.resolve(process.argv[1]) === __filename) {
   const PORT = Number(process.env.PORT) || 3000;
   const HOST = '0.0.0.0';
-  const app = createApp();
 
   app.listen(PORT, HOST, () => {
     console.log(`Server listening on http://${HOST}:${PORT}`);
   });
 }
+
+export default app;
