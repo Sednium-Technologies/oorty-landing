@@ -747,14 +747,6 @@ function initDownloader() {
     dlBtn.rel = 'noopener noreferrer';
     actions.appendChild(dlBtn);
 
-    if (primary.sha256Url) {
-      const sha = createEl('a', 'dl-sha-link', 'SHA-256 checksum');
-      sha.href = primary.sha256Url;
-      sha.target = '_blank';
-      sha.rel = 'noopener noreferrer';
-      actions.appendChild(sha);
-    }
-
     recEl.appendChild(info);
     recEl.appendChild(actions);
   }
@@ -788,13 +780,6 @@ function initDownloader() {
       );
 
       const actions = createEl('div', 'dl-item-actions');
-      if (item.sha256Url) {
-        const sha = createEl('a', 'dl-sha-link', 'SHA-256');
-        sha.href = item.sha256Url;
-        sha.target = '_blank';
-        sha.rel = 'noopener noreferrer';
-        actions.appendChild(sha);
-      }
       const btn = createEl('a', 'btn btn-ghost btn-sm', 'Download');
       btn.href = item.url;
       btn.setAttribute('download', '');
